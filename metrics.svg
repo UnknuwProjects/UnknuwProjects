@@ -48,7 +48,7 @@
   <circle cx="920" cy="21" r="4" fill="#7ee787"/>
 
   <text x="934" y="26" class="mono" fill="#7ee787" font-size="12">BUILDING IN PUBLIC</text>
-  <text x="900" y="57" class="mono muted" font-size="11">LIVE PROFILE · 05 DEC 2026</text>
+  <text x="900" y="57" class="mono muted" font-size="11">LIVE PROFILE · 06 DEC 2026</text>
 </g>
 
 <g>
@@ -59,8 +59,8 @@
 
   <g class="mono">
     <text x="78" y="216" class="label">REPOSITORIES</text>
-    <text x="78" y="267" class="value">62</text>
-    <text x="78" y="291" class="muted" font-size="11" textLength="230" lengthAdjust="spacingAndGlyphs">18 original · 44 forks · 11 private</text>
+    <text x="78" y="267" class="value">64</text>
+    <text x="78" y="291" class="muted" font-size="11" textLength="230" lengthAdjust="spacingAndGlyphs">19 original · 45 forks · 13 private</text>
 
     <text x="354" y="216" class="label">STARS RECEIVED</text>
     <text x="354" y="267" class="value">27</text>
@@ -85,33 +85,33 @@
 
   <text x="84" y="456" class="white">C++</text>
   <rect x="230" y="440" width="430" height="13" rx="6.5" fill="#26292d"/>
-  <rect x="230" y="440" width="348.0" height="13" rx="6.5" fill="#f34b7d"/>
-  <text x="680" y="452" class="white" text-anchor="end">80.93%</text>
+  <rect x="230" y="440" width="355.5" height="13" rx="6.5" fill="#f34b7d"/>
+  <text x="680" y="452" class="white" text-anchor="end">82.67%</text>
 
   <text x="84" y="495" class="white">Python</text>
   <rect x="230" y="479" width="430" height="13" rx="6.5" fill="#26292d"/>
-  <rect x="230" y="479" width="60.2" height="13" rx="6.5" fill="#3572a5"/>
-  <text x="680" y="491" class="white" text-anchor="end">14.00%</text>
+  <rect x="230" y="479" width="57.1" height="13" rx="6.5" fill="#3572a5"/>
+  <text x="680" y="491" class="white" text-anchor="end">13.28%</text>
 
-  <text x="84" y="534" class="white">C</text>
+  <text x="84" y="534" class="white">Java</text>
   <rect x="230" y="518" width="430" height="13" rx="6.5" fill="#26292d"/>
-  <rect x="230" y="518" width="8.1" height="13" rx="6.5" fill="#a8b9cc"/>
-  <text x="680" y="530" class="white" text-anchor="end">1.87%</text>
+  <rect x="230" y="518" width="4.3" height="13" rx="6.5" fill="#b07219"/>
+  <text x="680" y="530" class="white" text-anchor="end">0.99%</text>
 
   <text x="84" y="573" class="white">PowerShell</text>
   <rect x="230" y="557" width="430" height="13" rx="6.5" fill="#26292d"/>
-  <rect x="230" y="557" width="4.1" height="13" rx="6.5" fill="#ffa657"/>
-  <text x="680" y="569" class="white" text-anchor="end">0.95%</text>
+  <rect x="230" y="557" width="4.2" height="13" rx="6.5" fill="#ffa657"/>
+  <text x="680" y="569" class="white" text-anchor="end">0.98%</text>
 
-  <text x="84" y="612" class="white">Java</text>
+  <text x="84" y="612" class="white">Kotlin</text>
   <rect x="230" y="596" width="430" height="13" rx="6.5" fill="#26292d"/>
-  <rect x="230" y="596" width="3.7" height="13" rx="6.5" fill="#b07219"/>
+  <rect x="230" y="596" width="3.7" height="13" rx="6.5" fill="#a97bff"/>
   <text x="680" y="608" class="white" text-anchor="end">0.87%</text>
 
   <text x="84" y="651" class="white">GLSL</text>
   <rect x="230" y="635" width="430" height="13" rx="6.5" fill="#26292d"/>
   <rect x="230" y="635" width="3.0" height="13" rx="6.5" fill="#a5d6ff"/>
-  <text x="680" y="647" class="white" text-anchor="end">0.64%</text>
+  <text x="680" y="647" class="white" text-anchor="end">0.63%</text>
 
 </g>
 
@@ -123,27 +123,27 @@
 <g class="mono">
 
   <text x="796" y="452" class="muted" font-size="12">ALL-TIME CONTRIBUTIONS</text>
-  <text x="1110" y="452" class="white" font-size="20" text-anchor="end">1,528</text>
+  <text x="1110" y="452" class="white" font-size="20" text-anchor="end">1,686</text>
 
   <path d="M796 466H1116" stroke="#26292d"/>
 
   <text x="796" y="493" class="muted" font-size="12">LAST 365 DAYS</text>
-  <text x="1110" y="493" fill="#7ee787" font-size="20" text-anchor="end">1,507</text>
+  <text x="1110" y="493" fill="#7ee787" font-size="20" text-anchor="end">1,665</text>
 
   <path d="M796 507H1116" stroke="#26292d"/>
 
   <text x="796" y="534" class="muted" font-size="12">CURRENT STREAK</text>
-  <text x="1110" y="534" fill="#7ee787" font-size="20" text-anchor="end">3 days</text>
+  <text x="1110" y="534" fill="#7ee787" font-size="20" text-anchor="end">47 days</text>
 
   <path d="M796 548H1116" stroke="#26292d"/>
 
   <text x="796" y="575" class="muted" font-size="12">LONGEST STREAK</text>
-  <text x="1110" y="575" class="white" font-size="20" text-anchor="end">35 days</text>
+  <text x="1110" y="575" class="white" font-size="20" text-anchor="end">47 days</text>
 
   <path d="M796 589H1116" stroke="#26292d"/>
 
   <text x="796" y="616" class="muted" font-size="12">COMMITS</text>
-  <text x="1110" y="616" class="white" font-size="20" text-anchor="end">1,518</text>
+  <text x="1110" y="616" class="white" font-size="20" text-anchor="end">1,676</text>
 
   <path d="M796 630H1116" stroke="#26292d"/>
 
@@ -163,6 +163,6 @@
 </g>
 
 <text x="54" y="824" class="mono muted" font-size="11">LIVE DATA VIA GITHUB REST API / GENERATED BY GITHUB ACTIONS</text>
-<text x="1146" y="824" class="mono muted" font-size="11" text-anchor="end">UNKNUW · 05 DEC 2026</text>
+<text x="1146" y="824" class="mono muted" font-size="11" text-anchor="end">UNKNUW · 06 DEC 2026</text>
 
 </svg>
