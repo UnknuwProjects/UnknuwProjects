@@ -43,7 +43,7 @@ Mostly I take games that were never meant to run on a phone and make them run on
 - **[THPS4 Android Port](https://github.com/UnknuwProjects/THPS4-Port-Android)** (4 stars, 545 downloads) — Tony Hawk's Pro Skater 4 (Xbox), statically recompiled. No emulator.
 - **[Battle Realms: Zen Edition Android Port](https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android)** (4 stars, 480 downloads) — Campaign, skirmish and online multiplayer. Bring your own game files.
 - **[Speed Kings Android Port](https://github.com/UnknuwProjects/SpeedKings-Port-Android)** (2 stars, 183 downloads) — Speed Kings (Xbox) on ARM64, fully in Bahasa Indonesia. Touch, gyro, gamepad.
-- **[WWE 2K14 Android Port](https://github.com/UnknuwProjects/WWE2K14-Android)** (1 stars, 1,829 downloads) — WWE 2K14 (Xbox 360) recompiled with ReXGlue. Bring your own game.
+- **[WWE 2K14 Android Port](https://github.com/UnknuwProjects/WWE2K14-Android)** (1 star, 1,829 downloads) — WWE 2K14 (Xbox 360) recompiled with ReXGlue. Bring your own game.
 
 <sub>Counts refresh daily. Last updated 31 Dec 2026.</sub>
 <!-- highlights:end -->

@@ -43,7 +43,7 @@ rows.sort(key=lambda x: (-x[0], -x[1]))
 
 lines = []
 for stars, dl, title, repo, desc in rows:
-    lines.append(f"- **[{title}](https://github.com/UnknuwProjects/{repo})** ({stars} stars, {dl:,} downloads) — {desc}")
+    lines.append(f"- **[{title}](https://github.com/UnknuwProjects/{repo})** ({stars} star{'s' if stars != 1 else ''}, {dl:,} downloads) — {desc}")
 table = "\n".join(lines)
 today = (datetime.now(timezone.utc) + timedelta(hours=7)).strftime("%d %b %Y")
 block = (f"<!-- highlights:start -->\n{table}\n\n"
