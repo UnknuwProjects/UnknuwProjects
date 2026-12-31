@@ -37,17 +37,18 @@ Most of my work is understanding how a game or Android itself behaves under the 
 
 ## ⭐ Most Starred
 
+<!-- highlights:start -->
 <table>
 <tr>
 <td width="50%">
 
-**[Black-Continue](https://github.com/UnknuwProjects/Black-Continue)** · ⭐ 12
+**[Black-Continue](https://github.com/UnknuwProjects/Black-Continue)** · ⭐ 12 · ⬇️ 1,558
 Native Android port of *Black*, the 2006 Xbox FPS. Vulkan, touch and gyro controls, controller support. The one people actually starred — the rest of us are just happy to be here.
 
 </td>
 <td width="50%">
 
-**[PES 2018 Android Port](https://github.com/UnknuwProjects/PES2018-Port-Android)** · ⭐ 5
+**[PES 2018 Android Port](https://github.com/UnknuwProjects/PES2018-Port-Android)** · ⭐ 5 · ⬇️ 4,565
 PES 2018 (Xbox 360) recompiled for Android. Play from your own disc image, full Indonesian game text, Mali-friendly.
 
 </td>
@@ -55,13 +56,13 @@ PES 2018 (Xbox 360) recompiled for Android. Play from your own disc image, full 
 <tr>
 <td width="50%">
 
-**[THPS4 Android Port](https://github.com/UnknuwProjects/THPS4-Port-Android)** · ⭐ 4
+**[THPS4 Android Port](https://github.com/UnknuwProjects/THPS4-Port-Android)** · ⭐ 4 · ⬇️ 544
 Tony Hawk's Pro Skater 4 (Xbox) running natively on Android — statically recompiled, no emulation. Kickflips included, dignity optional.
 
 </td>
 <td width="50%">
 
-**[Battle Realms: Zen Edition Android Port](https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android)** · ⭐ 4
+**[Battle Realms: Zen Edition Android Port](https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android)** · ⭐ 4 · ⬇️ 480
 Campaign, skirmish, and online multiplayer on your phone. Bring your own game files; the dragons are on us.
 
 </td>
@@ -69,20 +70,21 @@ Campaign, skirmish, and online multiplayer on your phone. Bring your own game fi
 <tr>
 <td width="50%">
 
-**[Speed Kings Android Port](https://github.com/UnknuwProjects/SpeedKings-Port-Android)** · ⭐ 2
+**[Speed Kings Android Port](https://github.com/UnknuwProjects/SpeedKings-Port-Android)** · ⭐ 2 · ⬇️ 183
 Speed Kings (Xbox) recompiled to ARM64. Full Bahasa Indonesia, touch controls, gyro, gamepad. Helmets recommended.
 
 </td>
 <td width="50%">
 
-**[WWE 2K14 Android Port](https://github.com/UnknuwProjects/WWE2K14-Android)** · ⭐ 1
+**[WWE 2K14 Android Port](https://github.com/UnknuwProjects/WWE2K14-Android)** · ⭐ 1 · ⬇️ 1,829
 WWE 2K14 (Xbox 360) recompiled with ReXGlue. Bring your own game, bring your own folding chair.
 
 </td>
 </tr>
 </table>
 
-<sub>Star counts checked 31 Dec 2026. Yes, we're counting. No, we're not proud of it.</sub>
+<sub>Stars and downloads refreshed daily by GitHub Actions · Last updated 31 Dec 2026. Yes, we're counting. No, we're not proud of it.</sub>
+<!-- highlights:end -->
 
 ## What I Work On
 

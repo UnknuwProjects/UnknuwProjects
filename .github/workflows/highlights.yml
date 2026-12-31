@@ -1,0 +1,25 @@
+name: Refresh highlights
+
+on:
+  schedule:
+    - cron: "5 23 * * *" # Daily 06:05 Jakarta time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update stars and downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update-highlights.py
+      - name: Commit if changed
+        run: |
+          git config user.name "UnknuwProjects"
+          git config user.email "261109033+UnknuwProjects@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "Refresh stars and downloads" && git push
