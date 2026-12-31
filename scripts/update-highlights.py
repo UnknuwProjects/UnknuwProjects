@@ -5,17 +5,17 @@ from datetime import datetime, timezone, timedelta
 
 REPOS = [
     ("Black-Continue", "Black-Continue",
-     "Native Android port of *Black*, the 2006 Xbox FPS. Vulkan, touch and gyro controls, controller support. The one people actually starred — the rest of us are just happy to be here."),
+     "Native Android port of *Black* (Xbox, 2006). Vulkan, touch + gyro, controller support."),
     ("PES 2018 Android Port", "PES2018-Port-Android",
      "PES 2018 (Xbox 360) recompiled for Android. Play from your own disc image, full Indonesian game text, Mali-friendly."),
     ("THPS4 Android Port", "THPS4-Port-Android",
-     "Tony Hawk's Pro Skater 4 (Xbox) running natively on Android — statically recompiled, no emulation. Kickflips included, dignity optional."),
+     "Tony Hawk's Pro Skater 4 (Xbox), statically recompiled. No emulator."),
     ("Battle Realms: Zen Edition Android Port", "BattleRealms-Zen-Port-Android",
-     "Campaign, skirmish, and online multiplayer on your phone. Bring your own game files; the dragons are on us."),
+     "Campaign, skirmish and online multiplayer. Bring your own game files."),
     ("Speed Kings Android Port", "SpeedKings-Port-Android",
-     "Speed Kings (Xbox) recompiled to ARM64. Full Bahasa Indonesia, touch controls, gyro, gamepad. Helmets recommended."),
+     "Speed Kings (Xbox) on ARM64, fully in Bahasa Indonesia. Touch, gyro, gamepad."),
     ("WWE 2K14 Android Port", "WWE2K14-Android",
-     "WWE 2K14 (Xbox 360) recompiled with ReXGlue. Bring your own game, bring your own folding chair."),
+     "WWE 2K14 (Xbox 360) recompiled with ReXGlue. Bring your own game."),
 ]
 TOKEN = os.environ.get("GH_TOKEN", "")
 
@@ -41,17 +41,13 @@ for title, repo, desc in REPOS:
     rows.append((stars, downloads(repo), title, repo, desc))
 rows.sort(key=lambda x: (-x[0], -x[1]))
 
-cells = []
+lines = []
 for stars, dl, title, repo, desc in rows:
-    cells.append(
-        f'<td width="50%">\n\n**[{title}](https://github.com/UnknuwProjects/{repo})** · ⭐ {stars} · ⬇️ {dl:,}\n'
-        f'{desc}\n\n</td>')
-table = "<table>\n" + "\n".join(
-    "<tr>\n" + "\n".join(cells[i:i+2]) + "\n</tr>" for i in range(0, len(cells), 2)) + "\n</table>"
+    lines.append(f"- **[{title}](https://github.com/UnknuwProjects/{repo})** ({stars} stars, {dl:,} downloads) — {desc}")
+table = "\n".join(lines)
 today = (datetime.now(timezone.utc) + timedelta(hours=7)).strftime("%d %b %Y")
 block = (f"<!-- highlights:start -->\n{table}\n\n"
-         f"<sub>Stars and downloads refreshed daily by GitHub Actions · Last updated {today}. "
-         f"Yes, we're counting. No, we're not proud of it.</sub>\n<!-- highlights:end -->")
+         f"<sub>Counts refresh daily. Last updated {today}.</sub>\n<!-- highlights:end -->")
 
 path = os.path.join(os.path.dirname(__file__), "..", "README.md")
 readme = open(path).read()
