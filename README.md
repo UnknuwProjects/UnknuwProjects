@@ -4,12 +4,12 @@
 
 # UNKNUWPROJECTS
 
-**Full Nganggur Developer™**  
+**Full Nganggur Developer™**
 *Serious projects. Questionable sleep schedule.*
 
-`ANDROID` · `LINUX` · `MAGISK` · `KERNELSU` · `GAME PORTS`
+`ANDROID` · `GAME PORTS` · `STATIC RECOMPILATION` · `MAGISK` · `KERNELSU`
 
-<p><sub>Building useful things. Breaking things occasionally. Learning either way.</sub></p>
+<sub>Building useful things. Breaking things occasionally. Learning either way.</sub>
 
 </div>
 
@@ -23,80 +23,75 @@ Full Nganggur Developer — yes, it's a real title.
 No, HR hasn't called.
 
 user@unknuw:~$ current_focus
-Porting Xbox classics to Android.
-Android internals & kernel tools, too.
+Porting console classics to Android, natively.
+No emulator. No shortcuts. Just recompiled code and stubbornness.
 
 user@unknuw:~$ status
 Works on my device™ — yours may vary.
 Open an issue, we'll laugh together.
 ```
 
-I'm the developer behind **UnknuwProjects**. I build Android system tools, kernel utilities, and native game ports — the kind of projects that start with *"this probably shouldn't run on a phone"* and end with it running on a phone.
+I'm the developer behind **UnknuwProjects**. I build native Android game ports and system tools — the kind of projects that start with *"this probably shouldn't run on a phone"* and end with it running on a phone.
 
-Most of my work is understanding how Android behaves under the hood, then turning those experiments into tools other people can actually use. Straightforward code, honest docs, features with a real purpose. The occasional rabbit hole is part of the job. The rabbit hole usually wins.
+Most of my work is understanding how a game or Android itself behaves under the hood, then turning that into something other people can actually use. Straightforward code, honest docs, features with a real purpose. The occasional rabbit hole is part of the job. The rabbit hole usually wins.
 
-## Selected Projects
+## ⭐ Most Starred
 
 <table>
 <tr>
 <td width="50%">
 
-**THPS4 Android Port**
-Tony Hawk's Pro Skater 4 (Xbox) running natively on Android — recompiled, no emulation. Code lands once it's stable.
-[Repository →](https://github.com/UnknuwProjects/THPS4-Port-Android)
+**[Black-Continue](https://github.com/UnknuwProjects/Black-Continue)** · ⭐ 12
+Native Android port of *Black*, the 2006 Xbox FPS. Vulkan, touch and gyro controls, controller support. The one people actually starred — the rest of us are just happy to be here.
 
 </td>
 <td width="50%">
 
-**Black-Continue**
-Native Android port of Black, the 2006 Xbox FPS — Vulkan, SDL3, touch and gyro controls.
-[Repository →](https://github.com/UnknuwProjects/Black-Continue)
+**[PES 2018 Android Port](https://github.com/UnknuwProjects/PES2018-Port-Android)** · ⭐ 5
+PES 2018 (Xbox 360) recompiled for Android. Play from your own disc image, full Indonesian game text, Mali-friendly.
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-**GeneralsZH Android Port**
-Generals Zero Hour on Android. I translated the game and launcher into Indonesian, and keep a fork with extra graphics options.
-[Repository →](https://github.com/UnknuwProjects/GeneralsZH-Android-Port)
+**[THPS4 Android Port](https://github.com/UnknuwProjects/THPS4-Port-Android)** · ⭐ 4
+Tony Hawk's Pro Skater 4 (Xbox) running natively on Android — statically recompiled, no emulation. Kickflips included, dignity optional.
 
 </td>
 <td width="50%">
 
-**App Slayer**
-Companion app for the Background App Slayer module — floating monitor, per-game FPS reports, battery health.
-[App →](https://github.com/UnknuwProjects/App-Slayer) · [Module →](https://github.com/UnknuwProjects/Background-App-Slayer)
+**[Battle Realms: Zen Edition Android Port](https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android)** · ⭐ 4
+Campaign, skirmish, and online multiplayer on your phone. Bring your own game files; the dragons are on us.
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-**Hide Navbar Keyboard**
-Hides the navigation bar automatically when the keyboard opens. Android 10–15+.
-[Repository →](https://github.com/UnknuwProjects/Hide-Navbar-Keyboard)
+**[Speed Kings Android Port](https://github.com/UnknuwProjects/SpeedKings-Port-Android)** · ⭐ 2
+Speed Kings (Xbox) recompiled to ARM64. Full Bahasa Indonesia, touch controls, gyro, gamepad. Helmets recommended.
 
 </td>
 <td width="50%">
 
-**ZRAM Boost Dynamic**
-KernelSU module with install-time ZRAM size configuration — one size fits nobody.
-[Repository →](https://github.com/UnknuwProjects/ZRAM-Boost-Dynamic)
+**[WWE 2K14 Android Port](https://github.com/UnknuwProjects/WWE2K14-Android)** · ⭐ 1
+WWE 2K14 (Xbox 360) recompiled with ReXGlue. Bring your own game, bring your own folding chair.
 
 </td>
 </tr>
 </table>
 
+<sub>Star counts checked 31 Dec 2026. Yes, we're counting. No, we're not proud of it.</sub>
+
 ## What I Work On
 
 | Area | Current interests |
 |:--|:--|
-| Game ports | Recompiling Xbox classics for Android — Vulkan & SDL3, no emulation |
+| Game ports | Static recompilation of Xbox, Xbox 360, PS Vita, Wii and Switch titles for Android |
 | Android | System mods, automation, and tools people actually use |
 | Root ecosystem | Magisk & KernelSU modules, mostly born from my own annoyances |
-| Memory | ZRAM tuning & memory management — RAM is never enough |
-| Performance | Background process wrangling & tuning for smoother games |
+| Performance | Squeezing real FPS out of phones that were never asked |
 | Linux | Shell scripting and system-level experiments, usually at 3 AM |
 
 ## Toolchain
@@ -104,10 +99,10 @@ KernelSU module with install-time ZRAM size configuration — one size fits nobo
 | Category | Stack |
 |:--|:--|
 | Languages | C++, Java, Kotlin, Shell, Python, JavaScript |
-| Porting | XboxXBERecomp (my own), Vulkan, SDL3 |
-| Platforms | Android, Linux |
+| Porting | Static recompilation, Vulkan, OpenGL ES, SDL |
+| Platforms | Android (ARM64), Linux |
 | System tools | Magisk, KernelSU, ADB, Fastboot |
-| Workflow | Git, Terminal, too much coffee |
+| Workflow | Git, terminal, too much coffee |
 
 ## GitHub Overview
 
@@ -119,12 +114,13 @@ KernelSU module with install-time ZRAM size configuration — one size fits nobo
 
 </div>
 
-## A Few Things About How I Build
+## How I Build
 
-- I like tools that do one job and do it well. If it needs a manual, it already lost.
-- I would rather understand a bug than hide it under another workaround. Workarounds always come back. Usually at 3 AM.
-- Experiments are welcome; unexplained complexity isn't. If future-me can't read it, it doesn't ship.
+- One job, done well. If it needs a manual, it already lost.
+- Understand the bug instead of hiding it under a workaround. Workarounds always come back. Usually at 3 AM.
+- Experiments welcome; unexplained complexity isn't. If future-me can't read it, it doesn't ship.
 - Documentation matters, especially when future-me has forgotten everything. Future-me forgets everything.
+- Game files are never included. Bring your own copy — the port is ours, the game is yours.
 
 <div align="center">
 
