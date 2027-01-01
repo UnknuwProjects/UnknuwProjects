@@ -38,12 +38,12 @@ Mostly I take games that were never meant to run on a phone and make them run on
 ## Most starred
 
 <!-- highlights:start -->
-- **[Black-Continue](https://github.com/UnknuwProjects/Black-Continue)** (12 stars, 1,567 downloads) — Native Android port of *Black* (Xbox, 2006). Vulkan, touch + gyro, controller support.
-- **[PES 2018 Android Port](https://github.com/UnknuwProjects/PES2018-Port-Android)** (6 stars, 4,649 downloads) — PES 2018 (Xbox 360) recompiled for Android. Play from your own disc image, full Indonesian game text, Mali-friendly.
-- **[THPS4 Android Port](https://github.com/UnknuwProjects/THPS4-Port-Android)** (4 stars, 562 downloads) — Tony Hawk's Pro Skater 4 (Xbox), statically recompiled. No emulator.
-- **[Battle Realms: Zen Edition Android Port](https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android)** (4 stars, 492 downloads) — Campaign, skirmish and online multiplayer. Bring your own game files.
-- **[Speed Kings Android Port](https://github.com/UnknuwProjects/SpeedKings-Port-Android)** (2 stars, 184 downloads) — Speed Kings (Xbox) on ARM64, fully in Bahasa Indonesia. Touch, gyro, gamepad.
-- **[WWE 2K14 Android Port](https://github.com/UnknuwProjects/WWE2K14-Android)** (1 star, 1,886 downloads) — WWE 2K14 (Xbox 360) recompiled with ReXGlue. Bring your own game.
+- **[Black-Continue](https://github.com/UnknuwProjects/Black-Continue)** (12 stars, 1,568 downloads) — Native Android port of *Black* (Xbox, 2006). Vulkan, touch + gyro, controller support.
+- **[PES 2018 Android Port](https://github.com/UnknuwProjects/PES2018-Port-Android)** (6 stars, 4,662 downloads) — PES 2018 (Xbox 360) recompiled for Android. Play from your own disc image, full Indonesian game text, Mali-friendly.
+- **[THPS4 Android Port](https://github.com/UnknuwProjects/THPS4-Port-Android)** (4 stars, 564 downloads) — Tony Hawk's Pro Skater 4 (Xbox), statically recompiled. No emulator.
+- **[Battle Realms: Zen Edition Android Port](https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android)** (4 stars, 499 downloads) — Campaign, skirmish and online multiplayer. Bring your own game files.
+- **[Speed Kings Android Port](https://github.com/UnknuwProjects/SpeedKings-Port-Android)** (2 stars, 188 downloads) — Speed Kings (Xbox) on ARM64, fully in Bahasa Indonesia. Touch, gyro, gamepad.
+- **[WWE 2K14 Android Port](https://github.com/UnknuwProjects/WWE2K14-Android)** (1 star, 1,891 downloads) — WWE 2K14 (Xbox 360) recompiled with ReXGlue. Bring your own game.
 
 <sub>Counts refresh daily. Last updated 01 Jan 2027.</sub>
 <!-- highlights:end -->
